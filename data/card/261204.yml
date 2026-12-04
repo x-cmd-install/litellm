@@ -1,0 +1,235 @@
+about:
+  description: "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+  license: NOASSERTION
+  homepage: https://docs.litellm.ai/docs/
+  head: 0f67afc
+  archived: false
+  latestVersion: "v1.114.0-dev.1"
+  latestRelease: "v1.108.24"
+  latestPrerelease: "v1.114.0-dev.1"
+  collectedAt: 2026-12-04T03:29:00Z
+timeline:
+  created: 2023-07-27
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-03
+  lastPrerelease: 2026-12-04
+popularity:
+  star: 64448
+  watcher: 240
+  fork: 13802
+  release: 1614
+  contributor: 2172
+  pullRequest: 40051
+  issue: 14548
+language:
+  Python: 176360118
+  TypeScript: 21734757
+  Rust: 16020587
+  Go: 863637
+  HCL: 325072
+  Shell: 176862
+  PLpgSQL: 76591
+  PowerShell: 70160
+  Go Template: 50348
+  HTML: 49767
+  CSS: 40925
+  JavaScript: 27045
+  Makefile: 22233
+  Dockerfile: 16552
+  Jinja: 3101
+  Ruby: 1350
+totalBytes: 215839105
+recent:
+  last30d:
+    since: 2026-11-04
+    release: 71
+    mergedPR: 2875
+    openPR: 1602
+    closedIssue: 229
+    openIssue: 367
+    commit: 4116
+  last60d:
+    since: 2026-10-05
+    release: 100
+    mergedPR: 5027
+    openPR: 2555
+    closedIssue: 618
+    openIssue: 731
+    commit: 7574
+  last90d:
+    since: 2026-09-05
+    release: 100
+    mergedPR: 7323
+    openPR: 3243
+    closedIssue: 936
+    openIssue: 1066
+    commit: 15867
+  last180d:
+    since: 2026-06-07
+    release: 100
+    mergedPR: 11139
+    openPR: 4342
+    closedIssue: 2459
+    openIssue: 1371
+    commit: 25333
+  last360d:
+    since: 2025-12-09
+    release: 100
+    mergedPR: 16006
+    openPR: 4415
+    closedIssue: 5111
+    openIssue: 1420
+    commit: 38245
+  last720d:
+    since: 2024-12-14
+    release: 100
+    mergedPR: 20466
+    openPR: 4417
+    closedIssue: 9353
+    openIssue: 1427
+    commit: 39855
+total:
+  release: 1614
+  mergedPR: 23163
+  openPR: 4418
+  closedIssue: 13120
+  openIssue: 1428
+  commit: 58483
+---
+path: /home/runner/.x-repo/github.com/BerriAI/litellm
+collectedAt: 2026-12-04T03:34:45Z
+loc:
+  Python:
+    code: 3612779
+    comments: 69701
+    blanks: 624958
+    files: 9979
+  Json:
+    code: 551960
+    comments: 0
+    blanks: 8
+    files: 459
+  Rust:
+    code: 409861
+    comments: 718
+    blanks: 34830
+    files: 1710
+  Tsx:
+    code: 372819
+    comments: 4959
+    blanks: 43507
+    files: 1924
+  TypeScript:
+    code: 183851
+    comments: 39295
+    blanks: 15903
+    files: 1218
+  Go:
+    code: 23356
+    comments: 390
+    blanks: 2701
+    files: 103
+  Yaml:
+    code: 23075
+    comments: 1839
+    blanks: 1310
+    files: 295
+  Hcl:
+    code: 6869
+    comments: 730
+    blanks: 1316
+    files: 53
+  Sql:
+    code: 4613
+    comments: 878
+    blanks: 753
+    files: 350
+  JavaScript:
+    code: 3934
+    comments: 241
+    blanks: 173
+    files: 18
+  Toml:
+    code: 3449
+    comments: 112
+    blanks: 277
+    files: 108
+  Sh:
+    code: 3279
+    comments: 808
+    blanks: 360
+    files: 22
+  Css:
+    code: 1394
+    comments: 24
+    blanks: 96
+    files: 6
+  Pan:
+    code: 1276
+    comments: 0
+    blanks: 39
+    files: 2
+  PowerShell:
+    code: 1246
+    comments: 187
+    blanks: 103
+    files: 3
+  Svg:
+    code: 1075
+    comments: 35
+    blanks: 25
+    files: 120
+  Dockerfile:
+    code: 367
+    comments: 31
+    blanks: 85
+    files: 4
+  Makefile:
+    code: 269
+    comments: 63
+    blanks: 70
+    files: 2
+  Ini:
+    code: 179
+    comments: 31
+    blanks: 13
+    files: 4
+  Html:
+    code: 148
+    comments: 0
+    blanks: 20
+    files: 2
+  Bitbake:
+    code: 102
+    comments: 37
+    blanks: 22
+    files: 2
+  Bash:
+    code: 43
+    comments: 19
+    blanks: 13
+    files: 1
+  Ruby:
+    code: 17
+    comments: 12
+    blanks: 4
+    files: 1
+  Markdown:
+    code: 0
+    comments: 15169
+    blanks: 5722
+    files: 331
+  Text:
+    code: 0
+    comments: 41283
+    blanks: 39
+    files: 16
+total:
+  code: 5211334
+  comments: 192660
+  blanks: 733078
+  files: 16733
+---
+
+---

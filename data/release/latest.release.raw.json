@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.112.1",
   "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.112.1",
-  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.112.1\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.112.1\n\n2 PRs. 1 fixed. No action needed to upgrade\n\n### Changes\n\n- **MCP:** Fixed MCP OAuth users getting stuck after concurrent token refreshes, provider outages or a dead refresh grant (#55730)\n\n---\n\n[Full changelog](https://github.com/BerriAI/litellm/compare/v1.112.0...v1.112.1)\n"
+  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.112.1\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.112.1\n\n2 PRs. 1 fixed. No action needed to upgrade\n\n### Changes\n\n- **MCP:** Fixed MCP OAuth users getting stuck after concurrent token refreshes, provider outages or a dead refresh grant (#55730)\n\n---\n\n[Full changelog](https://github.com/BerriAI/litellm/compare/v1.112.0...v1.112.1)\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/BerriAI/litellm/releases/466922620/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
