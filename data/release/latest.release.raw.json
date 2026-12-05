@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/BerriAI/litellm/releases/466922620",
-  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/466922620/assets",
-  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/466922620/assets{?name,label}",
-  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.1",
-  "id": 466922620,
+  "url": "https://api.github.com/repos/BerriAI/litellm/releases/469799965",
+  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/469799965/assets",
+  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/469799965/assets{?name,label}",
+  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.2",
+  "id": 469799965,
   "author": {
     "login": "litellm-release[bot]",
     "id": 347182735,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOKALCgc4b1Kx8",
-  "tag_name": "v1.112.1",
+  "node_id": "RE_kwDOKALCgc4cAJQd",
+  "tag_name": "v1.112.2",
   "target_commitish": "main",
-  "name": "v1.112.1",
+  "name": "v1.112.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-02T20:00:15Z",
-  "updated_at": "2026-12-02T21:39:27Z",
-  "published_at": "2026-12-02T21:33:51Z",
+  "created_at": "2026-12-04T20:38:17Z",
+  "updated_at": "2026-12-05T01:47:43Z",
+  "published_at": "2026-12-04T22:43:20Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.112.1",
-  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.112.1",
-  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.112.1\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.112.1\n\n2 PRs. 1 fixed. No action needed to upgrade\n\n### Changes\n\n- **MCP:** Fixed MCP OAuth users getting stuck after concurrent token refreshes, provider outages or a dead refresh grant (#55730)\n\n---\n\n[Full changelog](https://github.com/BerriAI/litellm/compare/v1.112.0...v1.112.1)\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/BerriAI/litellm/releases/466922620/reactions",
-    "total_count": 1,
-    "+1": 1,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.112.2",
+  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.112.2",
+  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.112.2\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.112.2\n\n5 PRs. 2 fixed, 1 changed. 1 needs action\n\n### Action required\n\n- **Vertex AI and Gemini:** Set `GEMINI_API_BASE` on the proxy instead of sending `api_base` per request on `/v1beta/agents` (#56318)\n\n### Changes\n\n- **Vertex AI and Gemini:** Changed `/v1beta/agents` to answer 400 when a request sets the Gemini endpoint in `litellm_params_template` (#56318)\n- **Keys, teams and auth:** Fixed key auth failing behind a self-managed PgBouncer that rejects the `extra_float_digits` startup parameter, broken since v1.112.0 (#56231)\n- **Deployment:** Fixed startup crash on pods with a read-only root filesystem and no writable temp directory (#55719)\n\n---\n\nBackport #55838 · Backport #55931 · Backport #56305 · [Full changelog](https://github.com/BerriAI/litellm/compare/v1.112.1...v1.112.2)\n"
 }
