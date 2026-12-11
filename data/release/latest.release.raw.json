@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/BerriAI/litellm/releases/475938736",
-  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/475938736/assets",
-  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/475938736/assets{?name,label}",
-  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.1",
-  "id": 475938736,
+  "url": "https://api.github.com/repos/BerriAI/litellm/releases/477483904",
+  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/477483904/assets",
+  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/477483904/assets{?name,label}",
+  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.2",
+  "id": 477483904,
   "author": {
     "login": "litellm-release[bot]",
     "id": 347182735,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOKALCgc4cXj-w",
-  "tag_name": "v1.113.1",
+  "node_id": "RE_kwDOKALCgc4cddOA",
+  "tag_name": "v1.113.2",
   "target_commitish": "main",
-  "name": "v1.113.1",
+  "name": "v1.113.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-09T21:47:44Z",
-  "updated_at": "2026-12-09T23:36:33Z",
-  "published_at": "2026-12-09T23:03:18Z",
+  "created_at": "2026-12-10T21:16:32Z",
+  "updated_at": "2026-12-11T00:27:50Z",
+  "published_at": "2026-12-11T00:01:52Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.113.1",
-  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.113.1",
-  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.113.1\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.113.1\n\n7 PRs. 4 fixed, 1 changed, 1 improved. No action needed to upgrade\n\n### Changes\n\n- **AWS Bedrock:** Fixed `/v1/messages` failing for up to a minute when container credentials are close to expiry, broken since v1.111.0 (#56283)\n- **Cost tracking and pricing:** Fixed `/v1/messages` retries and fallbacks being billed at the price of the wrong deployment, broken since v1.113.0 (#57490)\n- **Logging and observability:** Fixed OTel v2 exporting no server span when the proxy runs under `ddtrace-run`, broken since v1.108.0 (#54016)\n- **Keys, teams and auth:** Fixed 403 on every delegated managed agent call when role-based access control is on (#57293)\n- **Performance:** Improved Docker image startup by shipping precompiled Python bytecode (#57613)\n- **Other:** Changed the blocked URL message to name the `user_url_allowed_hosts` setting that takes precedence (#57253)\n\n---\n\nBackport #57316 · Backport #57334 · Backport #57496 · Backport #57547 · Backport #57592 · [Full changelog](https://github.com/BerriAI/litellm/compare/v1.113.0...v1.113.1)\n"
+  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.113.2",
+  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.113.2",
+  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.113.2\n```\n\nSame command for the `docker.io/litellm/litellm` image\n\n## What's new in 1.113.2\n\n2 PRs. 1 fixed. No action needed to upgrade\n\n### Changes\n\n- **Other providers:** Fixed Fireworks router spend logs: they now show the served model, not `auto`, and the cost Fireworks reports (#57642)\n\n---\n\nBackport #57861 · [Full changelog](https://github.com/BerriAI/litellm/compare/v1.113.1...v1.113.2)\n"
 }
