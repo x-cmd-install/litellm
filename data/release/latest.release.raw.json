@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/BerriAI/litellm/releases/487416109",
-  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/487416109/assets",
-  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/487416109/assets{?name,label}",
-  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1",
-  "id": 487416109,
+  "url": "https://api.github.com/repos/BerriAI/litellm/releases/488711150",
+  "assets_url": "https://api.github.com/repos/BerriAI/litellm/releases/488711150/assets",
+  "upload_url": "https://uploads.github.com/repos/BerriAI/litellm/releases/488711150/assets{?name,label}",
+  "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
+  "id": 488711150,
   "author": {
     "login": "litellm-release[bot]",
     "id": 347182735,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOKALCgc4dDWEt",
-  "tag_name": "v1.114.1",
+  "node_id": "RE_kwDOKALCgc4dISPu",
+  "tag_name": "v1.114.2",
   "target_commitish": "main",
-  "name": "v1.114.1",
+  "name": "v1.114.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T02:12:44Z",
-  "updated_at": "2026-12-18T05:47:07Z",
-  "published_at": "2026-12-18T05:02:38Z",
+  "created_at": "2026-12-19T00:33:44Z",
+  "updated_at": "2026-12-19T02:39:20Z",
+  "published_at": "2026-12-19T02:37:14Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.114.1",
-  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.114.1",
-  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.114.1\n```\n\nSame command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images\n\n## What's new in 1.114.1\n\n5 PRs. 5 fixed, 5 changed. 8 need action\n\n### Action required\n\n- **MCP:** Add your identity provider's host to `user_url_allowed_hosts` if MCP OAuth sign-in uses an internal address (#59548)\n- **MCP:** If the gateway reaches the internet only through an HTTP proxy, set `litellm_settings.user_url_validation: false` (#59548)\n- **MCP:** Set `token_url` or `registration_url` to the final URL if your OAuth token or registration URL redirects (#59548)\n- **MCP:** Set the base URL or allowlist the host for OpenAPI-based MCP tools that call an internal or redirecting API (#59548)\n- **MCP:** `litellm_settings.user_url_validation: false` restores the old MCP behavior but turns off all outbound URL checks (#59548)\n- **Guardrails:** Read plain dict values in custom code guardrails, or set `full_request_metadata: true` on the guardrail (#59548)\n- **Cost tracking and pricing:** Set `general_settings.bill_all_guardrail_entries_on_failure: true` to bill custom guardrail costs on failures (#59548)\n- **Keys, teams and auth:** Send a `Content-Type` that matches the request body, mislabeled requests can now get 401 or 403 (#59548)\n\n### Changes\n\n- **MCP:** Changed OAuth token and registration requests to reach internal addresses only when allowlisted (#59548)\n- **MCP:** Changed OAuth token and registration requests to stop following redirects (#59548)\n- **MCP:** Changed OpenAPI tool calls to stop following redirects to another host (#59548)\n- **Guardrails:** Changed custom code guardrails to receive plain values, and `user_api_key_auth` is no longer passed (#59548)\n- **Cost tracking and pricing:** Changed failed requests to leave out custom guardrail costs unless `bill_all_guardrail_entries_on_failure` is on (#59548)\n- **Keys, teams and auth:** Fixed key settings not applying to requests whose `Content-Type` does not match the body (#59548)\n- **Other:** Fixed JSON request bodies sent as UTF-16 failing with a 400 error (#59548)\n- **Logging and observability:** Fixed spend log rows with a wrongly typed field being dropped, the field is now left empty (#59548)\n- **Other providers:** Fixed Fireworks calls on `/v1/messages`, `generateContent` and Interactions dropping the FireRouter response headers (#59339) <sup>Also in [1.112.9](https://github.com/BerriAI/litellm/releases/tag/v1.112.9), [1.113.7](https://github.com/BerriAI/litellm/releases/tag/v1.113.7)</sup>\n- **Deployment:** Fixed proxy startup failing with `TypeError: NoneType takes no arguments` without `a2a-sdk`, broken since v1.114.0 (#57905)\n\n---\n\nBackport #59347 · Backport #59376 · [Full changelog](https://github.com/BerriAI/litellm/compare/v1.114.0...v1.114.1)\n"
+  "tarball_url": "https://api.github.com/repos/BerriAI/litellm/tarball/v1.114.2",
+  "zipball_url": "https://api.github.com/repos/BerriAI/litellm/zipball/v1.114.2",
+  "body": "## Verify this release\n\n```bash\ncosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.114.2\n```\n\nSame command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images\n\n## What's new in 1.114.2\n\n6 PRs. 1 added, 1 fixed, 2 changed. 1 needs action\n\n### Action required\n\n- **Cost tracking and pricing:** Set `LITELLM_ENABLE_EXPERIMENTAL_SPEND_RECONCILIATION=true` or `LITELLM_ENABLE_EXPERIMENTAL_PROMPT_CACHE_ALERTS=true` to keep using either feature (#59822)\n\n### Changes\n\n- **Vertex AI and Gemini:** Changed Gemini request handling to read model behavior from `gemini_` cost map flags before the model name (#59507)\n- **Cost tracking and pricing:** Changed spend reconciliation and prompt cache alerts to stay off unless their `LITELLM_ENABLE_EXPERIMENTAL_*` flag is on (#59822)\n- **Keys, teams and auth:** Added `scim_settings.attribute_mapping.userName: user_id` so Entra SCIM updates stop hitting `DuplicateTargetEntries` (#59809)\n- **Keys, teams and auth:** Fixed `POST /customer/new` returning 422 when a customer has per-model `model_rpm_limit` or `model_tpm_limit`, broken since v1.114.1 (#59803)\n\n---\n\nBackport #59605 · [Full changelog](https://github.com/BerriAI/litellm/compare/v1.114.1...v1.114.2)\n"
 }
