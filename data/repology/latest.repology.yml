@@ -18,8 +18,8 @@
   srcname: litellm
   binname: litellm
   visiblename: litellm
-  version: 1.110.3
-  origversion: 1.110.3-1
+  version: 1.115.0
+  origversion: 1.115.0-1
   status: newest
   summary: Library to easily interface with LLM API providers.
   maintainers:
@@ -31,9 +31,9 @@
   srcname: litellm-bin
   binname: litellm-bin
   visiblename: litellm-bin
-  version: 1.110.2
-  origversion: 1.110.2-1
-  status: outdated
+  version: 1.115.0
+  origversion: 1.115.0-1
+  status: newest
   summary: Library to easily interface with LLM API providers (prebuilt wheel)
   maintainers:
     - alphajack@aur
@@ -72,7 +72,7 @@
     - raphael@megzari.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: litellm
   visiblename: litellm
   version: 1.108.0
@@ -82,5 +82,42 @@
   maintainers:
     - raphael@megzari.com
     - i@anish.land
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: litellm
+  visiblename: litellm
+  version: 1.113.0
+  origversion: null
+  status: outdated
+  summary: Call LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging
+  maintainers:
+    - raphael@megzari.com
+    - i@anish.land
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: litellm
+  binname: litellm
+  visiblename: litellm
+  version: 1.114.2
+  origversion: 1.114.2-1
+  status: outdated
+  summary: Library to easily interface with LLM API providers.
+  maintainers:
+    - alphajack@aur
+    - medaminezghal@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: litellm-bin
+  binname: litellm-bin
+  visiblename: litellm-bin
+  version: 1.114.2
+  origversion: 1.114.2-1
+  status: outdated
+  summary: Library to easily interface with LLM API providers (prebuilt wheel)
+  maintainers:
+    - alphajack@aur
   licenses:
     - MIT
