@@ -1,3 +1,16 @@
+- repo: aur
+  srcname: litellm
+  binname: litellm
+  visiblename: litellm
+  version: 1.115.1
+  origversion: 1.115.1-1
+  status: newest
+  summary: Library to easily interface with LLM API providers.
+  maintainers:
+    - alphajack@aur
+    - medaminezghal@aur
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: litellm
   binnames:
@@ -15,24 +28,11 @@
   categories:
     - Development/Other
 - repo: aur
-  srcname: litellm
-  binname: litellm
-  visiblename: litellm
-  version: 1.115.0
-  origversion: 1.115.0-1
-  status: newest
-  summary: Library to easily interface with LLM API providers.
-  maintainers:
-    - alphajack@aur
-    - medaminezghal@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: litellm-bin
   binname: litellm-bin
   visiblename: litellm-bin
-  version: 1.115.0
-  origversion: 1.115.0-1
+  version: 1.115.1
+  origversion: 1.115.1-1
   status: newest
   summary: Library to easily interface with LLM API providers (prebuilt wheel)
   maintainers:
@@ -100,9 +100,9 @@
   srcname: litellm
   binname: litellm
   visiblename: litellm
-  version: 1.114.2
-  origversion: 1.114.2-1
-  status: outdated
+  version: 1.115.1
+  origversion: 1.115.1-1
+  status: newest
   summary: Library to easily interface with LLM API providers.
   maintainers:
     - alphajack@aur
@@ -113,8 +113,8 @@
   srcname: litellm-bin
   binname: litellm-bin
   visiblename: litellm-bin
-  version: 1.114.2
-  origversion: 1.114.2-1
+  version: 1.115.0
+  origversion: 1.115.0-1
   status: outdated
   summary: Library to easily interface with LLM API providers (prebuilt wheel)
   maintainers:
