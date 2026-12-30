@@ -14,15 +14,15 @@ x install litellm
 
 ## Code insight
 
-Total: **5,769,102** lines of code across **16314** files in the top 5 languages.
+Total: **5,826,425** lines of code across **16457** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 4,011,780 | 68,908 | 694,089 | 10719 |
-| Json | 628,688 | 0 | 4 | 464 |
-| Rust | 435,214 | 750 | 36,646 | 1746 |
-| Tsx | 405,435 | 5,072 | 46,659 | 2054 |
-| TypeScript | 200,005 | 42,194 | 17,150 | 1331 |
+| Python | 4,058,885 | 68,907 | 702,782 | 10805 |
+| Json | 632,679 | 0 | 4 | 465 |
+| Rust | 436,269 | 750 | 36,718 | 1746 |
+| Tsx | 406,919 | 5,069 | 46,818 | 2056 |
+| TypeScript | 203,617 | 42,677 | 17,499 | 1385 |
 
 ## OpenSSF Scorecard
 
@@ -31,8 +31,8 @@ Overall score: **5.7 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.114.3` (2026-12-25)
-- **Last commit**: 2026-12-28
+- **Latest**: `v1.108.36` (2026-12-30)
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 66,266 · **Forks**: 14,476 · **Open issues**: 15,062 · **Contributors**: 2,424
+- **Stars**: 66,385 · **Forks**: 14,549 · **Open issues**: 15,101 · **Contributors**: 2,437
 
 ## Totals (cumulative)
 
-- **Releases**: 1658 · **Merged PRs**: 25788 · **Open PRs**: 5418 · **Closed issues**: 13922 · **Open issues**: 1140 · **Commits**: 60861
+- **Releases**: 1661 · **Merged PRs**: 25996 · **Open PRs**: 5386 · **Closed issues**: 13950 · **Open issues**: 1151 · **Commits**: 61045
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 55 | 2971 | 2064 | 329 | 294 | 4272 |
-| last60d | 2026-10-29 | 100 | 5848 | 3107 | 689 | 560 | 8602 |
-| 90d | 2026-09-29 | 100 | 8128 | 3875 | 1195 | 794 | 12126 |
-| last180d | 2026-07-01 | 100 | 13061 | 5133 | 2826 | 1087 | 28430 |
-| 360d | 2026-01-02 | 100 | 18167 | 5415 | 5661 | 1134 | 41262 |
-| last720d | 2025-01-07 | 100 | 22915 | 5417 | 10006 | 1140 | 41937 |
+| 30d | 2026-11-30 | 54 | 3042 | 2020 | 341 | 296 | 4555 |
+| last60d | 2026-10-31 | 100 | 5898 | 3096 | 691 | 559 | 8885 |
+| 90d | 2026-10-01 | 100 | 8185 | 3868 | 1183 | 793 | 12409 |
+| last180d | 2026-07-03 | 100 | 13206 | 5088 | 2826 | 1096 | 28713 |
+| 360d | 2026-01-04 | 100 | 18352 | 5383 | 5681 | 1145 | 41545 |
+| last720d | 2025-01-09 | 100 | 23106 | 5385 | 10014 | 1151 | 42094 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for litellm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:35:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:28:20Z._
